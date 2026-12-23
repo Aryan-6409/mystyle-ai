@@ -41,13 +41,37 @@
         </section>
 
         <section id="wardrobe" class="section">
-            <h2>My Digital Wardrobe</h2>
-            <p>All your favourite clothes in one place.</p>
+            <h2>My Digital Wardrobe 👕</h2>
+            <p>Upload and organize your favourite clothes.</p>
 
-            <div class="wardrobe" id="wardrobe">
-                <p>Your clothes will appear here.</p>
-            </div>
-        </section>
+            <div class="controls">
+                <input
+                    type="text"
+                    id="itemName"
+                    placeholder="Clothing name"
+                >
+
+                <select id="category">
+                <option>Shirt</option>
+                <option>T-Shirt</option>
+                <option>Pants</option>
+                <option>Jeans</option>
+                <option>Shoes</option>
+                <option>Jacket</option>
+                <option>Accessories</option>
+              </select>
+
+          <input type="file" id="photo" accept="image/*">
+
+          <button id="addButton" class="main-button">
+            + Add Clothes
+          </button>
+      </div>
+
+      <div class="wardrobe" id="wardrobe">
+        <p>Your clothes will appear here.</p>
+    </div>
+ </section>
 
         <section id="studio" class="section">
             <h2>Outfit Studio ✨</h2>
